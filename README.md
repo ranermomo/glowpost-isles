@@ -1,5 +1,9 @@
 # 微光邮屿 · GLOWPOST ISLES
 
+[![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/c/best-spot-the-difference-game-20261216-0400)
+[![make.fun rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/ranermomo/glowpost-isles/rank.svg)](https://make.fun/c/best-spot-the-difference-game-20261216-0400)
+[![make.fun reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/ranermomo/glowpost-isles/reward.svg)](https://make.fun/c/best-spot-the-difference-game-20261216-0400)
+
 一款原创的离线找不同游戏。暮色中的三座岛屿，24 处小小的变化：月湾邮局（7 处）、云上花房（8 处）、潮汐书屋（9 处）。
 
 ![月湾邮局：已发现三处差异，还剩四处](screenshots/1-lantern-post.jpg)
