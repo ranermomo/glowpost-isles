@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#163c3d">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>微光邮屿 · GLOWPOST ISLES — 原创找不同</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c4b49'/%3E%3Cpath d='M15 24h34v24H15zM15 24l17 14 17-14' fill='%23edd2a0' stroke='%231c4b49' stroke-width='3'/%3E%3Cpath d='M32 6l3 7 7 3-7 3-3 7-3-7-7-3 7-3z' fill='%23edb879'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="art/primitives.js" defer></script>
+  <script src="art/scenes.js" defer></script>
+  <script src="levels.js" defer></script>
+  <script src="sound.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+<main class="app">
+  <header class="masthead">
+    <a class="brand" href="#" aria-label="微光邮屿首页" id="brand">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 17h36v25H6zM6 17l18 14 18-14"/><path d="M24 2l3.3 7.6L35 13l-7.7 3.4L24 24l-3.3-7.6L13 13l7.7-3.4z"/></svg>
+      <span>GLOWPOST ISLES<small>微 光 邮 屿</small></span>
+    </a>
+    <div class="masthead-note"><span class="tiny-star">✦</span> LITTLE WORLDS, WORTH A SECOND LOOK</div>
+    <div class="header-tools">
+      <button class="icon-button" id="magnify" aria-label="开启双图放大镜" title="双图放大镜 Z" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></button>
+      <button class="icon-button" id="sound" aria-label="开启音效" title="音效 M" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5zM16 9l5 6m0-6l-5 6"/></svg></button>
+      <button class="icon-button" id="help" aria-label="玩法与键盘操作" title="玩法 ?"><span>?</span></button>
+    </div>
+  </header>
+
+  <section class="chapter-header" aria-labelledby="scene-title">
+    <div class="chapter-copy">
+      <div class="eyebrow"><span id="chapter-number">CHAPTER 01 / 03</span><i></i><span id="difficulty">初见 · GENTLE</span></div>
+      <h1 id="scene-title">The Lantern Post</h1>
+      <p><span id="scene-cn">月湾邮局</span><span class="dot">·</span>找出两幅画中的 <strong id="total">7</strong> 处不同</p>
+    </div>
+    <div class="remaining-block" aria-live="polite" aria-atomic="true"><span class="remaining-label">剩余 <small>TO FIND</small></span><strong id="remaining">07</strong><span class="remaining-unit">处</span></div>
+  </section>
+
+  <section class="comparison" aria-label="找不同游戏画面">
+    <article class="picture-card">
+      <div class="picture-label"><span><b>A</b> 初始的世界</span><small>THE ORIGINAL</small><span class="label-spark">✧</span></div>
+      <div class="stage" id="stage-a" tabindex="0" role="group" aria-label="左图。方向键移动光标，回车或空格确认差异。">
+        <div class="scene-art" id="art-a"></div><svg class="mark-layer" viewBox="0 0 600 500" aria-hidden="true" id="marks-a"></svg>
+        <div class="magnifier" id="lens-a" aria-hidden="true"></div>
+      </div>
+      <div class="card-caption"><span>Fig. <span class="figure-number">01</span>A</span><span id="caption-a">A LETTER FROM THE LITTLE THINGS</span><span>✦</span></div>
+    </article>
+    <div class="compare-seam" aria-hidden="true"><span>↔</span></div>
+    <article class="picture-card">
+      <div class="picture-label"><span><b>B</b> 记忆的回声</span><small>THE ECHO</small><span class="label-spark">✧</span></div>
+      <div class="stage" id="stage-b" tabindex="0" role="group" aria-label="右图。方向键移动光标，回车或空格确认差异。">
+        <div class="scene-art" id="art-b"></div><svg class="mark-layer" viewBox="0 0 600 500" aria-hidden="true" id="marks-b"></svg>
+        <div class="magnifier" id="lens-b" aria-hidden="true"></div>
+      </div>
+      <div class="card-caption"><span>Fig. <span class="figure-number">01</span>B</span><span>NOTICE WHAT THE EVENING CHANGED</span><span>✦</span></div>
+    </article>
+  </section>
+
+  <section class="play-bar" aria-label="游戏状态和工具">
+    <div class="discovery"><div class="discovery-heading"><span>已收集的微光</span><strong id="found-count">0 / 7</strong></div><div class="find-dots" id="find-dots" aria-label="已找到的差异"></div></div>
+    <div class="time-block"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 8v5l3 2M9 2h6"/></svg><div><span id="timer-label">暮色倒计时</span><strong id="timer">04:00</strong></div><button class="pause-button" id="pause" aria-label="暂停游戏" title="暂停 P">Ⅱ</button></div>
+    <div class="actions"><button id="hint" class="hint-button"><span class="hint-symbol">✧</span> 给我一点光 <kbd>H</kbd><span id="hint-count">3</span></button><button class="icon-button replay-button" id="restart" aria-label="重新开始本关" title="重玩 R">↻</button></div>
+  </section>
+
+  <div class="message-line"><p id="message" role="status">慢慢看。每一处微光，都藏着一个小小的不同。</p><button class="mode-button" id="mode">切换悠游模式 <span>↗</span></button></div>
+
+  <footer class="journey-footer">
+    <div class="journey-label"><span>THE ARCHIPELAGO</span><small>一封信，三座岛屿。</small></div>
+    <nav class="island-nav" aria-label="选择岛屿"><button class="island-tab active" data-level="0" aria-current="step"><span>01</span> 月湾邮局 <i></i></button><div class="nav-line"></div><button class="island-tab" data-level="1"><span>02</span> 云上花房 <i></i></button><div class="nav-line"></div><button class="island-tab" data-level="2"><span>03</span> 潮汐书屋 <i></i></button></nav>
+    <span class="keyboard-note"><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> 移动 <kbd>↵</kbd> 标记</span>
+  </footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-body" id="dialog-body"></div></dialog>
+<div class="sr-only" id="announcement" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "screenshots/1-lantern-post.jpg",
+    "viewport": [
+      1280,
+      920
+    ],
+    "bytes": 217403,
+    "chapter": 1,
+    "found": 3,
+    "remaining": 4,
+    "method": "Chromium page.screenshot, JPEG quality 91; actual mouse clicks; offline after initial local load; no image editing."
+  },
+  {
+    "file": "screenshots/2-glass-garden.jpg",
+    "viewport": [
+      1280,
+      920
+    ],
+    "bytes": 213389,
+    "chapter": 2,
+    "found": 3,
+    "remaining": 5,
+    "method": "Chromium page.screenshot, JPEG quality 91; actual mouse clicks; offline after initial local load; no image editing."
+  },
+  {
+    "file": "screenshots/3-tide-library.jpg",
+    "viewport": [
+      1280,
+      920
+    ],
+    "bytes": 214494,
+    "chapter": 3,
+    "found": 4,
+    "remaining": 5,
+    "method": "Chromium page.screenshot, JPEG quality 91; actual mouse clicks; offline after initial local load; no image editing."
+  }
+]

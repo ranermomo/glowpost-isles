@@ -1,0 +1,40 @@
+/* SPDX-License-Identifier: MIT — Difference geometry and the three-stop journey. */
+'use strict';
+window.Levels = [
+  {name:'The Lantern Post',cn:'月湾邮局',number:'01',tag:'A LETTER FROM THE LITTLE THINGS',difficulty:'初见 · GENTLE',time:240,
+   story:'暮色落下，最后一封信还在路上。',color:'#e7bc80',
+   differences:[
+    {id:'moon',x:489,y:67,r:35,name:'月亮的盈缺'},
+    {id:'smoke',x:331,y:90,r:34,name:'烟囱的一缕炊烟'},
+    {id:'seal',x:269,y:265,r:18,name:'信封的火漆颜色'},
+    {id:'window',x:377,y:281,r:21,name:'窗格的线条'},
+    {id:'flag',x:486,y:315,r:20,name:'邮箱的小旗颜色'},
+    {id:'tail',x:179,y:348,r:23,name:'猫咪卷起的尾巴'},
+    {id:'sail',x:82,y:416,r:20,name:'船帆上的图案'},
+   ]},
+  {name:'The Glass Garden',cn:'云上花房',number:'02',tag:'WHERE SMALL WONDERS GROW',difficulty:'寻觅 · CURIOUS',time:270,
+   story:'种子收集月光，等待一场温柔的雨。',color:'#bad39f',
+   differences:[
+    {id:'halo',x:103,y:64,r:35,name:'月亮的光环'},
+    {id:'vane',x:315,y:64,r:20,name:'屋顶叶片的方向'},
+    {id:'seedling',x:286,y:204,r:24,name:'玻璃后的新芽'},
+    {id:'blossom',x:144,y:283,r:22,name:'盆栽的花朵颜色'},
+    {id:'spout',x:452,y:328,r:22,name:'浇水壶的喷嘴'},
+    {id:'wheel',x:309,y:381,r:19,name:'花车的轮辐'},
+    {id:'moth',x:489,y:210,r:22,name:'飞蛾的翅膀纹样'},
+    {id:'snail',x:88,y:383,r:20,name:'蜗牛壳的螺纹'},
+   ]},
+  {name:'The Tide Library',cn:'潮汐书屋',number:'03',tag:'EVERY TIDE TELLS A STORY',difficulty:'凝望 · KEEN',time:300,
+   story:'潮水翻过书页，故事留在星星之间。',color:'#a6c8bd',
+   differences:[
+    {id:'constellation',x:443,y:68,r:21,name:'星座中最亮的星'},
+    {id:'clock',x:287,y:174,r:29,name:'钟表的时针'},
+    {id:'lens',x:450,y:167,r:20,name:'望远镜的镜片'},
+    {id:'pennant',x:181,y:129,r:23,name:'书屋的三角旗'},
+    {id:'book',x:384,y:331,r:18,name:'书脊的金色线条'},
+    {id:'lamp',x:116,y:283,r:23,name:'树下灯笼的亮暗'},
+    {id:'ear',x:207,y:342,r:18,name:'猫咪耳朵的颜色'},
+    {id:'shell',x:487,y:387,r:21,name:'贝壳上的小印记'},
+    {id:'fish',x:365,y:442,r:27,name:'小鱼的颜色'},
+   ]},
+];
